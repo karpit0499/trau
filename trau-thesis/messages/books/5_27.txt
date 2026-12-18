@@ -1,0 +1,1 @@
+In row 1165, the isbn should be "9780356519159, 0356519155" and the publisher should be "Little, Brown Book Group Limited". For row 2017, the number_of_pages needs to be changed to "368". In row 2959, the author column should be "老子". For row 6475, the title should be "Anatomy and Physiology Coloring Workbook" and the number_of_pages should be "416".

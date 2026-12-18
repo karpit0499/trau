@@ -1,0 +1,1 @@
+In row 105, the zip code should be 6888 and the rate should be 5. For row 352, the rate needs to be 0, and in row 2273, the rate should also be 0.

@@ -1,0 +1,1 @@
+In row 307, the number_of_pages should be 16 instead of "16 pages, Colour". For row 411, the number_of_pages needs to be changed to 112 instead of "112 pages". In row 2528, the date_published is missing and should be Nov 24, 2012. For row 3759, the publisher should be Aubier and the number_of_pages should be 339. Finally, in row 6515, the number_of_pages should be 384.

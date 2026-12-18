@@ -1,0 +1,1 @@
+In row 697, the name should be "community hospital inc" because of its address and phone number. In row 785, the county should be "madison" because of its zip code and phone number, and the measure_name should be "heart failure patients given an evaluation of left ventricular systolic (lvs) function" because of its measure_code and state_average.

@@ -1,0 +1,1 @@
+In row 375, the zip value should be 35594 because of the phone and address information. For row 798, the county should be madison because of the phone and zip code. Finally, in row 960, the city should be enterprise because of the phone and zip code.

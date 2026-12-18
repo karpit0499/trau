@@ -1,0 +1,1 @@
+In row 1270, the rate should be 7 instead of 7.0, and in row 2855, the rate should also be 7 instead of 7.0. For row 2179, the zip code should be 2857 instead of 02857 and the rate should be 0 instead of 0.0.

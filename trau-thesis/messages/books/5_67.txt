@@ -1,0 +1,1 @@
+For row 1840, the date_published column should be "Feb 05, 2015" instead of being empty. In row 5407, the author should be "Robert Service" rather than an empty value. For row 9466, the publisher column needs to be changed from empty to "Ediciones Akal". Finally, in row 9604, the number_of_pages should be "448" instead of "448 pages".

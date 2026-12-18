@@ -1,0 +1,1 @@
+I've checked the rows and noticed a few things that need fixing. For the rate column, row 12 should be 7 instead of 7.0, and row 3896 should be 6 instead of 6.0. Also, the rate for rows 1785, 2388, 2898, 4261, 4347, and 9130 should all be 0 instead of 0.0. Finally, in row 9929, the zip code should be 7061 instead of 07061.

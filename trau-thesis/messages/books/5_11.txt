@@ -1,0 +1,1 @@
+In row 369, the number_of_pages should be 224 instead of "224 pages". For row 9392, the date_published needs to be 2005, the publisher should be William Morrow, HarperCollinsPublishers r, and the number_of_pages should be 242.

@@ -1,0 +1,1 @@
+In row 974, the curr_reading_kwh should be 23611 and the consumption_kwh should be 216. For row 2793, the customer_name should be Lesley Russell because of its meter_serial and account_no, the consumption_kwh should be 367, and the reading_type should be smart. Finally, in row 4492, the unit_rate_p_kwh should be 26.35 because of its tariff_name and tariff_code.

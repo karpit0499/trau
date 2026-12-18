@@ -1,0 +1,1 @@
+In row 3010, the rate should be 7 instead of 7.0, and in row 3262, the rate needs to be 0 instead of 0.0. For row 6597, the rate should also be 0 instead of 0.0. In row 7180, the zip code should be 6074 because of its zip code and the rate should be 5 instead of 5.0. Finally, in row 8026, the zip code should be 3084 because of its zip code and the rate should be 0 instead of 0.0.

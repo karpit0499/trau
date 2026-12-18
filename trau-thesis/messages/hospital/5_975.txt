@@ -1,0 +1,1 @@
+In row 431, the address_1 should be 315 w hickory st because of the phone and name columns. In row 654, the name should be wedowee hospital because of the phone and address_1 columns, and the city should be wedowee because of the phone and zip code.

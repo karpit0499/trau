@@ -1,0 +1,1 @@
+In row 264, the publisher should be Counterpoint Press and the number_of_pages should be 208. For row 322, the number_of_pages needs to be changed to 416. In row 2729, the number_of_pages is missing and should be 189. Finally, in row 8763, the publisher should be Universidad Externado de Colombia.

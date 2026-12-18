@@ -1,0 +1,1 @@
+In row 509, the state should be IN because of its area_code. For row 652, the zip should be 2835 and the rate should be 0. In row 6987, the zip should be 631 and the rate should be 0.

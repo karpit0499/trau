@@ -1,0 +1,1 @@
+In row 2595, the rate should be 7 instead of 7.0, and in row 4856, the rate should be 6 instead of 6.0. For row 5562, the zip should be 6470 instead of 06470 and the rate should be 5 instead of 5.0. Finally, in row 8666, the zip should be 8882 instead of 08882.

@@ -1,0 +1,251 @@
+{
+ "trau": "1.0",
+ "created": "2026-12-18T09:38:44+01:00",
+ "table": "hospital",
+ "dirty_file": "datasets/hospital/dirty.csv",
+ "dirty_sha256": "e9fd58424fe5d661b2af64ca01b211866f9759328bebb26a78b30428a0e00696",
+ "rows": 1000,
+ "columns": 20,
+ "row_key_column": "index",
+ "tuples": 10,
+ "seed": 27,
+ "model": "gemma4:26b-a4b-it-qat",
+ "model_host": "http://localhost:11434",
+ "user": null,
+ "checked_rows": [
+  2,
+  244,
+  394,
+  485,
+  538,
+  611,
+  646,
+  665,
+  868,
+  895
+ ],
+ "rows_given": true,
+ "message": "In row 244, the provider_number should be 10015 because of its phone number and address, and the state_average should be al_ami-1. In row 485, the city is wrong and should be ozark because of its phone number and zip code. For row 646, the state_average should be al_ami-7a. In row 868, the owner should be voluntary non-profit - private because of its phone number and address. Finally, in row 895, the city should be fayette and the county should also be fayette because of its phone number and zip code.",
+ "marks": [
+  {
+   "row": 244,
+   "column": "provider_number",
+   "value": "x00x5",
+   "correct": "10015",
+   "kind": "x",
+   "because": [
+    "address_1",
+    "phone"
+   ]
+  },
+  {
+   "row": 244,
+   "column": "state_average",
+   "value": "ax_ami-1",
+   "correct": "al_ami-1",
+   "kind": "x",
+   "because": []
+  },
+  {
+   "row": 485,
+   "column": "city",
+   "value": "xzark",
+   "correct": "ozark",
+   "kind": "x",
+   "because": [
+    "zip",
+    "phone"
+   ]
+  },
+  {
+   "row": 646,
+   "column": "state_average",
+   "value": "alxami-7a",
+   "correct": "al_ami-7a",
+   "kind": "x",
+   "because": []
+  },
+  {
+   "row": 868,
+   "column": "owner",
+   "value": "voluxtary xox-profit - private",
+   "correct": "voluntary non-profit - private",
+   "kind": "x",
+   "because": [
+    "address_1",
+    "phone"
+   ]
+  },
+  {
+   "row": 895,
+   "column": "city",
+   "value": "faxette",
+   "correct": "fayette",
+   "kind": "x",
+   "because": [
+    "zip",
+    "phone"
+   ]
+  },
+  {
+   "row": 895,
+   "column": "county",
+   "value": "fayexxe",
+   "correct": "fayette",
+   "kind": "x",
+   "because": [
+    "zip",
+    "phone"
+   ]
+  }
+ ],
+ "hypotheses": [
+  {
+   "id": "H1",
+   "error_type": "character substitution",
+   "columns": [
+    "name",
+    "address_1",
+    "city",
+    "county",
+    "type",
+    "owner",
+    "condition",
+    "measure_name"
+   ],
+   "description": "The letter 'a' or 'e' is frequently replaced by 'x' throughout various text columns.",
+   "pattern": "[a-z]*x[a-z]*",
+   "key": "provider_number"
+  },
+  {
+   "id": "H2",
+   "error_type": "typo/misspelling",
+   "columns": [
+    "condition",
+    "measure_name",
+    "type"
+   ],
+   "description": "Common medical terms and hospital types contain minor spelling errors or character swaps.",
+   "pattern": ".*[a-z]{2,}[^a-z]{1}[a-z]{2,}.*",
+   "key": "provider_number"
+  },
+  {
+   "id": "H3",
+   "error_type": "invalid value",
+   "columns": [
+    "state"
+   ],
+   "description": "State abbreviations contain non-standard characters like 'x' or 'a' instead of valid US state codes.",
+   "pattern": "[a-z]{2}",
+   "key": "city"
+  },
+  {
+   "id": "H4",
+   "error_type": "invalid value",
+   "columns": [
+    "emergency_service"
+   ],
+   "description": "Boolean-style columns contain misspelled versions of 'yes' or 'no'.",
+   "pattern": "y[ex]s|xo",
+   "key": "name"
+  },
+  {
+   "id": "H5",
+   "error_type": "data corruption",
+   "columns": [
+    "zip",
+    "phone",
+    "provider_number"
+   ],
+   "description": "Numeric identifiers contain alphabetic characters or 'x' placeholders.",
+   "pattern": ".*[a-z].*",
+   "key": "name"
+  }
+ ],
+ "rules": [
+  {
+   "type": "pattern",
+   "columns": [
+    "provider_number",
+    "name",
+    "address_1",
+    "address_2",
+    "address_3",
+    "city",
+    "county",
+    "state",
+    "zip",
+    "phone",
+    "type",
+    "owner",
+    "emergency_service",
+    "condition",
+    "measure_name",
+    "state_average"
+   ],
+   "candidate_regex": ".*x.*",
+   "criterion": "A cell is an error if it contains the letter 'x' where it does not belong in a word or number, specifically replacing 'a' or 'e'.",
+   "confirmed": true,
+   "cells": 154
+  },
+  {
+   "type": "pattern",
+   "columns": [
+    "provider_number",
+    "zip",
+    "phone"
+   ],
+   "candidate_regex": ".*[a-z].*",
+   "criterion": "Numeric identifier columns containing alphabetic characters are errors.",
+   "confirmed": true,
+   "cells": 28
+  },
+  {
+   "type": "pattern",
+   "columns": [
+    "emergency_service"
+   ],
+   "candidate_regex": "y[ex]s|xo",
+   "criterion": "Boolean-style columns containing misspelled versions of 'yes' or 'no' are errors.",
+   "confirmed": false,
+   "cells": 0
+  },
+  {
+   "type": "pattern",
+   "columns": [
+    "state"
+   ],
+   "candidate_regex": "[a-z]{2}",
+   "criterion": "State abbreviations containing non-standard characters like 'x' or 'a' instead of valid US state codes are errors.",
+   "confirmed": false,
+   "cells": 0
+  }
+ ],
+ "flagged_cells": 404,
+ "flags_per_source": {
+  "your correction": 7,
+  "rule": 147,
+  "missing-value tool": 0,
+  "added-text tool": 0,
+  "typo detector": 365,
+  "reason": 122
+ },
+ "flags_only_from": {
+  "your correction": 7,
+  "rule": 0,
+  "missing-value tool": 0,
+  "added-text tool": 0,
+  "typo detector": 250,
+  "reason": 0
+ },
+ "seconds": {
+  "plan": 25.3,
+  "chat": 6.02,
+  "generalize_rules": 8.16,
+  "generalize_detectors": 0.07
+ },
+ "requests": 3,
+ "sent": 3,
+ "not_readable": 0,
+ "server_errors": 0
+}

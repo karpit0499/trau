@@ -1,0 +1,1 @@
+For row 24, the phone number should be 3347938701 based on the address and name, and the emergency_service value should be yes because of the phone number and county. In row 225, the condition needs to be changed to heart attack since it matches the state_average and measure_name.

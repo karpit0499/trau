@@ -1,0 +1,1 @@
+I've looked through the data and found a few things that need fixing. For the rate column, row 374 should be 5, row 2201 should be 7, row 8057 should be 6, row 9275 should be 6, row 9337 should be 5, and row 9604 should be 0. Also, a few zip codes need to be updated to remove the leading zero: row 4991 should be 5446, row 8778 should be 5842, and row 9337 should be 6024.

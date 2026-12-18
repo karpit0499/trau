@@ -1,0 +1,1 @@
+In row 219, the measure_name should be "heart attack patients given aspirin at arrival" because of its measure_code and state_average. Also, in row 551, the county should be "montgomery" because of its zip code and phone number.

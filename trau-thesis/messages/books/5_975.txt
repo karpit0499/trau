@@ -1,0 +1,1 @@
+In row 322, the number_of_pages should be 416 instead of "416 pages". For row 742, the date_published needs to be "May 16, 2017" and the publisher should be "Yearling". In row 3334, the title is missing and should be "Ms. Marvel". Finally, in row 8197, the date_published should be changed to "Mar 07, 2014".

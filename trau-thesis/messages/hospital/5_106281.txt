@@ -1,0 +1,1 @@
+In row 877, the type column has "acute care hoxpitalx" but it should be "acute care hospitals" as indicated by the sample and state_average columns.

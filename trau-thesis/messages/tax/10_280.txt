@@ -1,0 +1,1 @@
+I noticed a few errors in the table that need fixing. For row 840, the rate should be 0 instead of 0.0, and similarly, the rate for row 8593 should be 0 instead of 0.0. In row 6432, the rate needs to be 5 instead of 5.0, and for row 8220, the rate should be 9 instead of 9.0. Finally, the zip code for row 9809 should be 4342 instead of 04342 because of its zip code.

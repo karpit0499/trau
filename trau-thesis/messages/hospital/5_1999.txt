@@ -1,0 +1,1 @@
+In row 769, the score should be 93% instead of x3%. For row 824, the phone number should be 2564944000 because of the name and address. Finally, in row 964, the type should be acute care hospitals because of the sample and state average.

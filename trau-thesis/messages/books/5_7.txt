@@ -1,0 +1,1 @@
+In row 297, the number_of_pages should be 288 instead of "288 pages". For row 1306, the date_published needs to be October 1999, the publisher should be Scholastic, and the number_of_pages should be 88.

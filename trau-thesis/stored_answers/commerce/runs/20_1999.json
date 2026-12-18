@@ -1,0 +1,1 @@
+{"run": "20_1999", "failed": {"a6d3d678eb9ba0862588bb27d486567356d5886d1bd17893a2fa926f01671d0b": {"prompt_tokens": 2894, "completion_tokens": 1037, "attempt": 2, "content_chars": 2489, "cut_off": false}}}

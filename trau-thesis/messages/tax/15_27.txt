@@ -1,0 +1,1 @@
+In row 219, the zip code should be 81420 instead of 01907. For rows 2145, 4788, and 9265, the rate should be 5 instead of 5.0. Finally, the rate should be 0 instead of 0.0 for rows 3266, 3321, 6300, and 7360.

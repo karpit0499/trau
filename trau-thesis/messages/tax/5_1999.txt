@@ -1,0 +1,1 @@
+In row 2053, the rate should be 0 instead of 0.0. For row 3607, the rate should be 0 instead of 0.0. Finally, in row 6636, the rate needs to be changed from 0.0 to 0.

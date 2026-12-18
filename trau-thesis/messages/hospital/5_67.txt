@@ -1,0 +1,1 @@
+In row 385, the name should be "univ of south alabama medical center" because of its phone and address_1. For row 919, the emergency_service value should be "yes" because of its phone and county. Finally, in row 926, the type needs to be changed to "acute care hospitals" because of its state_average and sample.

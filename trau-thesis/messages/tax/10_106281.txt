@@ -1,0 +1,1 @@
+In row 506, the state should be WY because of its area code, and the rate should be 0. For row 1531, the rate needs to be 7. In row 2785, the zip should be 4122. For row 3483, the rate should be 6. In row 4466, the rate should be 0. In row 5520, the rate should be 5. For row 6816, the rate should be 0. Finally, the rate should be 0 in both row 9611 and row 9925.

@@ -1,0 +1,1 @@
+In row 411, the number_of_pages should be 112 instead of "112 pages". For row 5354, the number_of_pages needs to be changed to 867. In row 7477, you should update the author to Horacio Quiroga and change the date_published to Mar 16, 2014. Finally, in row 8860, the author should be Harold Kremer and the publisher should be Editorial EAFIT.

@@ -1,0 +1,1 @@
+I noticed a few errors in the data that need to be fixed. For row 961, the zip should be 682 and the rate should be 0. In row 1003, the zip needs to be 3576 and the rate should be 0. Row 1658 has a rate of 9.0 that should just be 9. For rows 2264, 2737, 3516, 6433, 7232, 7569, and 9878, the rate should be 0 instead of 0.0. Lastly, in row 5952, the zip should be 4547.

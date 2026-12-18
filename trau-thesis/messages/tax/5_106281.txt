@@ -1,0 +1,1 @@
+In row 3923, the rate should be 6 instead of 6.0. For row 6848, the zip should be 2334 instead of 02334. In rows 7692 and 9764, the rate should be 0 instead of 0.0.

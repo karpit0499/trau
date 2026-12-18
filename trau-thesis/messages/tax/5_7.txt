@@ -1,0 +1,1 @@
+In row 3432, the rate should be 0 instead of 0.0, and in row 6852, the rate should also be 0 instead of 0.0. For row 5039, the zip should be 4225 instead of 04225. Finally, in row 8101, the rate should be 2 instead of 2.0.

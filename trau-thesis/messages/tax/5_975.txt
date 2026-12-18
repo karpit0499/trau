@@ -1,0 +1,1 @@
+In row 2721, the zip code should be 3452 instead of 03452 and the rate should be 0 instead of 0.0. For row 3057, the zip code needs to be 5609. In row 4079, the zip code should be 6232 and the rate should be 5. For row 6477, the zip code should be 5741. Finally, in row 7230, the rate should be 5.
